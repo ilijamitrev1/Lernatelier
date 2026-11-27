@@ -68,40 +68,19 @@ Ich habe meine zwei grosse Ziele für heute erreicht und bin mega froh dafür. K
 
 ### Planung 27.11.2026
 
-- [ ] Bei falschen Befehl Ausgaben machen, und dem Benutzer die Möglichekit geben, diese zu korrigieren, damit sein Befehl auch funktioniert.
-- [ ] Die befehle in einer JSON Datei speichern, damit sie auch beim nächsten Start da sind und nicht verschwinden.
-- [ ] Planung für das nächste Mal
+- [x] Bei falschen Befehl Ausgaben machen, und dem Benutzer die Möglichekit geben, diese zu korrigieren, damit sein Befehl auch funktioniert.
+- [x] Die befehle in einer JSON Datei speichern, damit sie auch beim nächsten Start da sind und nicht verschwinden.
+- [x] Planung für das nächste Mal
 
 #### Tagesreflexion
-<!--
-Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
-und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
-Nicht wiederholen, was die Checkboxen schon aussagen.
-Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
--->
 
-...Ihr Text...
-
-
-<!--
-Fügen Sie hier die weiteren Tage der Lernperiode ein.
--->
+Ich habe heute die meiner Meinung nach wichtigsten Zielen erreicht, denn ohne sie hätte wäre mein Projekt nicht das, was ich will. Ich habe jetzt eine Datei, wo alles gespeichert wird und die Befehle werden geprüft, bevor die sie gespeichert werden. Zudem kommen auch Vorschläge, die der Eingabe entsprechen. Ich finde, das macht Sinn, denn es passiert oft, dass ein Befehl falsch eingegeben wird. Es war nicht einfach, aber ich habe es geschafft.
 
 ### Planung 04.12.2026
-<!--
-Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
-Umfang: ca. 30 - 60 Minuten je Arbeitspaket
-Markieren Sie beendete Arbeitspakete mit einem x.
 
-Beispiele:
-- [ ] noch nicht erledigte Aufgabe
-- [x] erledigte Aufgabe
--->
-
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-
+- [ ] Vorschläge entfernen und so machen, dass sie nicht nach jeder Eingabe wieder kommen sondern nur am Anfang. 
+- [ ] Befehl machen, z.B. "hilfe", damit man weiss, was man eingeben muss, um einen Befehl zu erstellen, löschen oder bearbeiten können.
+- [ ] Planung für das nächste Mal
 
 #### Tagesreflexion
 <!--
