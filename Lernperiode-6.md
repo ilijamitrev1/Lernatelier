@@ -78,39 +78,19 @@ Ich habe heute die meiner Meinung nach wichtigsten Zielen erreicht, denn ohne si
 
 ### Planung 04.12.2026
 
-- [ ] Vorschläge entfernen und so machen, dass sie nicht nach jeder Eingabe wieder kommen sondern nur am Anfang. 
-- [ ] Befehl machen, z.B. "hilfe", damit man weiss, was man eingeben muss, um einen Befehl zu erstellen, löschen oder bearbeiten können.
-- [ ] Planung für das nächste Mal
+- [x] Vorschläge entfernen und so machen, dass sie nicht nach jeder Eingabe wieder kommen sondern nur am Anfang. 
+- [x] Befehl machen, z.B. "hilfe", damit man weiss, was man eingeben muss, um einen Befehl zu erstellen, löschen oder bearbeiten können.
+- [x] Planung für das nächste Mal
 
 #### Tagesreflexion
-<!--
-Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
-und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
-Nicht wiederholen, was die Checkboxen schon aussagen.
-Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
--->
 
-...Ihr Text...
-
-
-<!--
-Fügen Sie hier die weiteren Tage der Lernperiode ein.
--->
+Ich habe heute meine Ziele erledigt und bin sehr zufrieden, wie es funktioniert. Das Ergebnis ist mega und das Programm hat eine gute Baiss und funktioniert gut. Das nächste Mal würde ich einfach einen feinschleif noch machen und auch bisschen die Erklärungen beim hilfe-kommando verbessern.
 
 ### Planung 11.12.2026
-<!--
-Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
-Umfang: ca. 30 - 60 Minuten je Arbeitspaket
-Markieren Sie beendete Arbeitspakete mit einem x.
 
-Beispiele:
-- [ ] noch nicht erledigte Aufgabe
-- [x] erledigte Aufgabe
--->
-
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Erklärungen beim Hilfe-Kommando verbessern und verständlicher machen
+- [ ] Doppelte Namen prüfen und verständlich melden
+- [ ] Planung für das nächste Mal
 
 
 #### Tagesreflexion
