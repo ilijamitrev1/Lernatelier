@@ -88,40 +88,20 @@ Ich habe heute meine Ziele erledigt und bin sehr zufrieden, wie es funktioniert.
 
 ### Planung 11.12.2026
 
-- [ ] Erklärungen beim Hilfe-Kommando verbessern und verständlicher machen
-- [ ] Doppelte Namen prüfen und verständlich melden
-- [ ] Planung für das nächste Mal
+- [x] Erklärungen beim Hilfe-Kommando verbessern und verständlicher machen
+- [x] Doppelte Namen prüfen und verständlich melden
+- [x] Planung für das nächste Mal
 
 
 #### Tagesreflexion
-<!--
-Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
-und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
-Nicht wiederholen, was die Checkboxen schon aussagen.
-Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
--->
 
-...Ihr Text...
-
-
-<!--
-Fügen Sie hier die weiteren Tage der Lernperiode ein.
--->
+Ich habe heute meine 2 Ziele umgesetzt und meine App fast bis zur Perfektion gebracht. Das nächste Mal muss ich noch ein paar finale Änderungen machen udn tests, um sicherzustellen, dass die App läuft und sich so verhaltet, wie ich es mir wünsche. Im Ganzen aber gefällt mir schon, wie meine App funktioniert und sie erfüllt meine Erwartungen vom Anfang der Lernperiode.
 
 ### Planung 18.12.2026
-<!--
-Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
-Umfang: ca. 30 - 60 Minuten je Arbeitspaket
-Markieren Sie beendete Arbeitspakete mit einem x.
 
-Beispiele:
-- [ ] noch nicht erledigte Aufgabe
-- [x] erledigte Aufgabe
--->
-
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Löschbestätigung einbauen: Vor dem Entfernen eines Befehls nach j/n fragen und nur bei j löschen.
+- [ ] Befehlsverwaltung abschliessend prüfen: Erstellen, Bearbeiten und Löschen ausprobieren und sicherstellen, dass hilfe die passenden Schritte verständlich erklärt.
+- [ ] Abschlussreflexionen schreiben und dieses Projekt abschliessen.
 
 
 #### Tagesreflexion
